@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="蔡芳宇的個人部落格" />
+        <meta name="author" content="蔡芳宇" />
+        <title>蔡芳宇54 | 個人作品集</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/png" href="assets/images/cat.png" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            /* 中文字不需要大寫轉換，字距稍微放寬比較好讀 */
+            .section-heading { letter-spacing: 0.1em; }
+            /* 作品集圖片統一高度，避免參差不齊 */
+            .portfolio-item img { width: 100%; height: 260px; object-fit: cover; }
+            /* 個人經歷時間軸中間的年份圓圈 */
+            .timeline .timeline-image h4 { font-size: 1rem; margin-top: 50px; }
+            @media (min-width: 992px) {
+                .timeline .timeline-image h4 { font-size: 1.3rem; margin-top: 60px; }
+            }
+            .skill-stars { font-size: 1.5rem; }
+            .media-card { background: #fff; border-radius: 0.5rem; padding: 1.5rem; box-shadow: 0 0.25rem 1rem rgba(0,0,0,0.08); }
+            .map-wrap iframe { width: 100%; max-width: 800px; height: 450px; border: 0; border-radius: 0.5rem; }
+            /* 檸檬汽水廣告文案的文字框 */
+            .ad-copy-box { background: #fff; border: 2px solid #ffc800; border-radius: 0.75rem; padding: 2rem; box-shadow: 0 0.25rem 1rem rgba(0,0,0,0.08); }
+            /* 文字框左上方的「廣告文案」標籤，字體與圖片標題「檸檬汽水」相同 */
+            .ad-copy-label { font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 1.5rem; font-weight: 700; color: #212529; margin-bottom: 0.75rem; }
+            .ad-copy-title { font-weight: 700; font-size: 1.15rem; margin-bottom: 0.5rem; }
+            .ad-copy { white-space: pre-line; font-size: 1.1rem; line-height: 1.9; margin-bottom: 1.5rem; }
+
+            section[id] {
+                scroll-margin-top: 72px;
+            }
+        </style>
+    </head>
+    <body id="page-top">
+        <!-- 導覽列 -->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand" href="#page-top" data-i18n="brand">蔡芳宇54 | 個人作品集</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#section1" data-i18n="nav_about">關於我</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section2" data-i18n="nav_exp">個人經歷</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section3" data-i18n="nav_skills">個人技能</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section4" data-i18n="nav_music">音樂作品</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section5" data-i18n="nav_video">影片作品</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section6" data-i18n="nav_img">圖片作品</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section7" data-i18n="nav_reflect">學習心得與反思</a></li>
+                        <li class="nav-item d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
+                            <button id="langToggle" type="button" class="btn btn-outline-warning btn-sm fw-bold">
+                                EN
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 頁頭區 -->
+        <header class="masthead">
+            <div class="container">
+                <div class="masthead-subheading" data-i18n="hero_sub">歡迎來到我的部落格！</div>
+                <div class="masthead-heading" data-i18n="hero_title">蔡芳宇 的個人部落格</div>
+                <a class="btn btn-primary btn-xl" href="#section1" data-i18n="hero_btn">認識我</a>
+            </div>
+        </header>
+
+        <!-- 個人介紹 -->
+        <section class="page-section" id="section1">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading" data-i18n="about_title">關於我</h2>
+                    <h3 class="section-subheading text-muted" data-i18n="about_sub">在此部落格中，將分享我在工作上及生活中的點滴。</h3>
+                </div>
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-md-4 text-center mb-4 mb-md-0">
+                        <img class="rounded-circle img-fluid" src="assets/images/my_photo.png" alt="蔡芳宇照片" width="200" height="200" />
+                    </div>
+                    <div class="col-md-6 text-center text-md-start">
+                        <h3 data-i18n="about_name">蔡芳宇</h3>
+                        <p class="text-muted">
+                            <strong><a href="https://www.ntue.edu.tw/?Lang=zh-tw" data-i18n="about_school">國立台北教育大學</a></strong><span data-i18n="about_role">大學部學生</span>
+                        </p>
+                        <p data-i18n-html="about_p1">我是一位大學生，專注於<mark>課堂學習</mark> 和 <mark>C++ 程式設計</mark>。</p>
+                        <p data-i18n="about_p2">此外，我也熱愛閱讀、遊玩線上電子遊戲、參觀展覽。</p>
+                        <p data-i18n="about_p3">未來希望能持續深耕軟體工程與系統開發領域，強化演算法與後端架構的實務能力，並結合生成式 AI 工具提升開發與創作效率，目標是做出穩定且能解決實際問題的系統。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 個人經歷介紹 -->
+        <section class="page-section bg-light" id="section2">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading" data-i18n="exp_title">個人經歷</h2>
+                    <h3 class="section-subheading text-muted" data-i18n="exp_sub">我的學習與工作歷程</h3>
+                </div>
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-image"><h4>2023<br />-<br />2027</h4></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>2023 - 2027</h4>
+                                <h4 class="subheading" data-i18n="exp_item1">國立台北教育大學資訊科學系學士</h4>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><h4>2027<br />-<br />2029</h4></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>2027 - 2029</h4>
+                                <h4 class="subheading" data-i18n="exp_item2">XXX大學碩士生</h4>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><h4 data-i18n-html="exp_tbc">未完<br />待續</h4></div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 技能介紹 -->
+        <section class="page-section" id="section3">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading" data-i18n="skills_title">個人技能</h2>
+                    <h3 class="section-subheading text-muted" data-i18n="skills_sub">程式語言與數位創作工具</h3>
+                </div>
+
+                <!-- 類別一：程式設計能力 -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center mb-4">
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;" data-i18n="skills_cat1">程式設計能力</h4>
+                    </div>
+                </div>
+                <div class="row text-center justify-content-center mb-5">
+                    <div class="col-md-4 col-lg-3">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fab fa-java fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Java</h4>
+                        <p class="skill-stars">⭐</p>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-code fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">C++</h4>
+                        <p class="skill-stars">⭐⭐⭐</p>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fab fa-python fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Python</h4>
+                        <p class="skill-stars">⭐</p>
+                    </div>
+                </div>
+
+                <!-- 類別二：網頁技術與 AI 應用 -->
+                <div class="row justify-content-center mt-5">
+                    <div class="col-lg-10 text-center mb-4">
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;" data-i18n="skills_cat2">網頁技術與 AI 應用</h4>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h4 class="mb-0">HTML / CSS / Bootstrap</h4>
+                                <h4 class="mb-0">75%</h4>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-warning text-dark fw-bold" role="progressbar" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h4 class="mb-0" data-i18n="skill_img">AI 圖像生成（Gemini Nano Banana）</h4>
+                                <h4 class="mb-0">85%</h4>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-warning text-dark fw-bold" role="progressbar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h4 class="mb-0" data-i18n="skill_music">AI 音樂生成（Google Lyria 3.5 / Suno AI）</h4>
+                                <h4 class="mb-0">80%</h4>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-warning text-dark fw-bold" role="progressbar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h4 class="mb-0" data-i18n="skill_prompt">文案撰寫與 Prompt 設計</h4>
+                                <h4 class="mb-0">80%</h4>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-warning text-dark fw-bold" role="progressbar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2">
+                                <h4 class="mb-0" data-i18n="skill_video">AI 影片生成與剪輯（Claude）</h4>
+                                <h4 class="mb-0">70%</h4>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-warning text-dark fw-bold" role="progressbar" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 音樂作品介紹 -->
+        <section class="page-section bg-light" id="section4">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading" data-i18n="music_title">音樂作品</h2>
+                    <h3 class="section-subheading text-muted" data-i18n="music_sub">AI 生成音樂與創作說明</h3>
+                </div>
+
+                <!-- 作品一：Google Lyria 3.5 生成式音樂 -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center mb-4">
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;" data-i18n="music1_heading">Google Lyria 3.5 生成式音樂</h4>
+                        <p class="text-muted mb-0 text-start" style="font-size: 1.2rem; text-indent: 2em;" data-i18n-html="music1_desc">使用 Google Lyria 3.5 模型，創作一首結合 <strong>Ambient</strong> 與 <strong>Dark Downtempo</strong> 風格的純音樂。將速度設定在約 60 BPM，營造緩慢且極具空間感的聽覺氛圍，配上選用低沉的 Synth Pad、深邃的 Sub-bass、輕柔的 Electric Piano，並疊加帶有厚重 Reverb 的環境音效。開頭以微弱的黑膠雜音與延伸的低音漸入，全曲刻意避免強烈的節奏起伏，在寧靜、沉靜且空靈的情緒中慢慢 Fade out，適合發呆、冥想與放空時聆聽。</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-8 mb-4">
+                        <div class="card border-0 media-card text-center">
+                            <h4 class="mb-3"><i class="fas fa-music text-primary me-2"></i><span data-i18n="music1_name">空靈樂</span></h4>
+                            <audio controls class="w-100">
+                                <source src="assets/audio/空靈樂.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 作品二：Suno AI 音樂創作 -->
+                <div class="row justify-content-center mt-5">
+                    <div class="col-lg-10 text-center mb-4">
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;" data-i18n="music2_heading">Suno AI，獨一無二的音樂創作</h4>
+                        <p class="text-muted mb-0 text-start" style="font-size: 1.2rem; text-indent: 2em;" data-i18n="music2_desc">使用 Suno AI 進行音樂創作，結合主題設定與曲風描述，完成歌曲《鳳凰花開的那天》。作品以畢業季節與青春回憶為主題，呈現出溫暖且帶有離別感傷的氛圍。</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-8 mb-4">
+                        <div class="card border-0 media-card text-center">
+                            <h4 class="mb-3"><i class="fas fa-music text-primary me-2"></i><span data-i18n="music2_name">鳳凰花開的那天</span></h4>
+                            <audio controls class="w-100">
+                                <source src="assets/audio/鳳凰花開的那天.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 視訊作品介紹 -->
+        <section class="page-section" id="section5">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading" data-i18n="video_title">影片作品</h2>
+                    <h3 class="section-subheading text-muted" data-i18n="video_sub">期中專案成果展示</h3>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center mb-4">
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;" data-i18n="video1_heading">期中專案──皮克敏走路開花宣傳片</h4>
+                        <p class="text-muted mb-0 text-start" style="font-size: 1.2rem; text-indent: 2em;" data-i18n-html="video1_desc">本專案使用 <strong>Claude</strong> 協助生成可愛風格的 AI 宣傳影片，希望透過輕鬆有趣的故事推廣《皮克敏》給更多人，吸引大家更樂於出門散步，也能在遊戲中結交更多好友一同遊玩。影片描繪主角最初總是待在家中感到無聊，自從接觸皮克敏後，為了累積種花與培養皮克敏的獎勵收益，開始減少搭乘公車，改以步行或騎腳踏車代步。在日常移動中不僅增加了運動量，也讓原本平凡的生活變得更有趣、更有動力走出戶外探索。</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <video controls class="w-100 rounded shadow">
+                            <source src="assets/video/皮克敏走路開花宣傳片_720p.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 圖片作品集介紹與描述 -->
+        <section class="page-section bg-light" id="section6">
+            <!-- 模板的作品集樣式是寫在 #portfolio 底下，所以這層要加 id="portfolio" -->
+            <div class="container" id="portfolio">
+                <div class="text-center">
+                    <h2 class="section-heading" data-i18n="img_title">圖片作品</h2>
+                    <h3 class="section-subheading text-muted" data-i18n="img_sub">點擊圖片可放大查看</h3>
+                </div>
+                <!-- 作業一：礁島（兩種風格並列） -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center mb-4">
+                        <!-- 字級 2rem：介於圖片標題(1.5rem)與區塊大標(2.5rem)之間 -->
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;" data-i18n="img1_heading">《我的礁島想像》──用 Gemini Nano Banana 打造創意圖像</h4>
+                        <p class="text-muted mb-0 text-start" style="font-size: 1.2rem; text-indent: 2em;" data-i18n-html="img1_desc">以「礁島」為固定主體，構思島上的海岸環境、動植物與建築特色，使用 Gemini（Nano Banana 模型）撰寫 prompt，並透過控制 prompt 中的風格描述，產出不同風格的圖片。左圖以<strong>寫實風格</strong>呈現礁島的整體景觀，右圖則以<strong>畢卡索立體派風格</strong>突顯島上的特色。</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-6 mb-4">
+                        <div class="card border-0 portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/images/礁島自然風.jpg" alt="礁島自然風" />
+                            </a>
+                            <div class="card-body portfolio-caption">
+                                <div class="portfolio-caption-heading" data-i18n="img1_left">礁島自然風</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card border-0 portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/images/礁島畢卡索風.jpg" alt="礁島畢卡索風" />
+                            </a>
+                            <div class="card-body portfolio-caption">
+                                <div class="portfolio-caption-heading" data-i18n="img1_right">礁島畢卡索風</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 作業二：檸檬汽水（另一份作業，排在下方） -->
+                <div class="row justify-content-center mt-5">
+                    <div class="col-lg-10 text-center mb-4">
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;" data-i18n="img2_heading">從 AI 商品到廣告文案</h4>
+                        <p class="text-muted mb-0 text-start" style="font-size: 1.2rem; text-indent: 2em;" data-i18n="img2_desc">先用 prompt 控制 Gemini（Nano Banana 模型）生成一款「新商品」的產品圖片（檸檬汽水），再針對這項商品設計 prompt，讓 AI 生成產品介紹與推廣文案（如 slogan、社群貼文或廣告腳本），最後將商品圖片與廣告文案結合，整理成一份完整的廣告成品。</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-6 mb-4">
+                        <div class="card border-0 portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/images/檸檬汽水.jpg" alt="檸檬汽水" />
+                            </a>
+                            <div class="card-body portfolio-caption">
+                                <div class="portfolio-caption-heading" data-i18n="img2_name">檸檬汽水</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 廣告文案文字框（white-space: pre-line 保留原本的換行） -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="ad-copy-label" data-i18n="ad_label">廣告文案</div>
+                        <div class="ad-copy-box">
+<p class="ad-copy-title" data-i18n="ad_post_title">【貼文內文】</p>
+<p class="ad-copy">🍋 一口微醺感？不，是夏日最純粹的清涼解渴！ ✨
+陽光曬過的午後，你需要的是這一瓶優雅與涼爽的完美結合。
+全新推出 Lemon Soda 檸檬氣泡水，用極簡透明玻璃瓶身，盛裝最極致的夏日爽快感！
+✨ 三大不可錯過的爽快特色：
+1️⃣ 真實檸檬鮮切入瓶 🍋 看得見的真實鮮切檸檬片，每一口都能品嚐到微酸帶甜的天然果肉口感，告別人工香精，給舌尖最純粹的果香體驗。
+2️⃣ 細緻氣泡，清爽可口 🫧
+黃金比例的高壓細緻氣泡，入口瞬間炸裂，瞬間帶走悶熱與疲憊，口感順暢不刺喉，極致清涼超解膩！
+3️⃣ 輕巧設計，隨時攜帶 🎒 採用精緻輕量化的透明玻璃瓶裝，不管是戶外野餐、辦公室下午茶，還是健身運動後補水，都能輕鬆帶著走，隨時隨地開啟質感生活。
+擺脫沉重負擔，享受輕盈氣泡體驗！
+不論是搭配餐點解膩，還是拍照打卡，Lemon Soda 都是你的最佳時尚配件 📸。
+👉 現在就點擊 Bio 連結選購，體驗一口入魂的清涼！</p>
+<p class="ad-copy-title" data-i18n="ad_hash_title">【貼文標籤 Hashtags】</p>
+<p class="ad-copy mb-0">#LemonSoda #檸檬氣泡水 #天然檸檬片 #清爽解渴 #氣泡水推薦 #輕巧易攜 #夏日必備 #質感生活 #飲料打卡 #氣泡飲料 #野餐必備</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 學習心得與反思 -->
+        <section class="page-section" id="section7">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading" data-i18n="reflect_title">學習心得與反思</h2>
+                    <h3 class="section-subheading text-muted" data-i18n="reflect_sub">本學期的學習收穫與 AI 工具應用</h3>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="card border-0 media-card p-4 p-md-5">
+                            <p style="font-size: 1.15rem; line-height: 2; text-indent: 2em;" data-i18n="reflect_p1">在修習這門課程後，我學到了許多實用的技能，也實際接觸到各式各樣的 AI 功能。透過課堂上的動手實作，我深刻意識到如今的 AI 技術進步飛速——它不僅能生成精緻的作品圖像與影片，甚至能寫出宛如真實出現在 Instagram 上的廣告宣傳文案，連 emoji 的搭配都掌握得恰到好處。</p>
+                            <p class="mb-0" style="font-size: 1.15rem; line-height: 2; text-indent: 2em;" data-i18n="reflect_p2">這堂課讓我帶走許多寶貴的經驗，包括實用的 Prompt 控制公式與樣板，未來只要想更精準地引導 AI，都能回頭參照樣板進行微調。同時我也學到一個很棒的技巧：為了避免 AI 產出過度生硬的「AI 味」成品，我們可以先尋找自己平常喜歡的版型或參考風格，再讓 AI 依照該架構去延伸生成。整體而言，這學期確實收穫了許多能實際運用在未來創作與開發上的技巧！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 頁尾區 -->
+        <footer class="footer py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 text-lg-start">
+                        <span data-i18n="footer_contact">聯絡我：</span><a href="mailto:s111216019@stu.ntue.edu.tw">s111216019@stu.ntue.edu.tw</a>
+                    </div>
+                    <div class="col-lg-6 text-lg-end">
+                        <time datetime="2026-12-17" data-i18n="footer_updated">最後更新日期：2026年12月17日</time>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- 作品集彈出視窗 -->
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2 data-i18n="img1_left">礁島自然風</h2>
+                                    <img class="img-fluid d-block mx-auto" src="assets/images/礁島自然風.jpg" alt="礁島自然風" />
+                                    <button class="btn btn-primary btn-xl" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-times me-1"></i>
+                                        <span data-i18n="btn_close">關閉</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2 data-i18n="img1_right">礁島畢卡索風</h2>
+                                    <img class="img-fluid d-block mx-auto" src="assets/images/礁島畢卡索風.jpg" alt="礁島畢卡索風" />
+                                    <button class="btn btn-primary btn-xl" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-times me-1"></i>
+                                        <span data-i18n="btn_close">關閉</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2 data-i18n="img2_name">檸檬汽水</h2>
+                                    <img class="img-fluid d-block mx-auto" src="assets/images/檸檬汽水.jpg" alt="檸檬汽水" />
+                                    <button class="btn btn-primary btn-xl" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-times me-1"></i>
+                                        <span data-i18n="btn_close">關閉</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 返回頁首按鈕 -->
+        <button id="backToTop" type="button" class="btn btn-warning rounded-circle shadow"
+                style="position: fixed; bottom: 30px; right: 30px; width: 48px; height: 48px; display: none; z-index: 1000;"
+                title="返回頁首">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+
+        <script>
+            // 1. 返回頁首按鈕
+            const backToTopBtn = document.getElementById('backToTop');
+            window.addEventListener('scroll', function () {
+                if (window.scrollY > 300) {
+                    backToTopBtn.style.display = 'block';
+                } else {
+                    backToTopBtn.style.display = 'none';
+                }
+            });
+            backToTopBtn.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // 2. 解決點擊或捲動時導覽列亮燈（active）錯位的問題
+            document.addEventListener('DOMContentLoaded', function () {
+                const navLinks = document.querySelectorAll('#mainNav .nav-link');
+                const sections = document.querySelectorAll('section[id]');
+
+                function updateActiveNav() {
+                    let current = '';
+                    const scrollPos = window.scrollY + 120;
+
+                    sections.forEach(section => {
+                        const top = section.offsetTop;
+                        const height = section.offsetHeight;
+                        if (scrollPos >= top && scrollPos < top + height) {
+                            current = section.getAttribute('id');
+                        }
+                    });
+
+                    // 如果已經滑到頁面最底部（誤差 50px 內），強制亮最後一個區塊（學習心得與反思）
+                    if ((window.innerHeight + window.scrollY) >= document.body.scrollHeight - 50) {
+                        current = sections[sections.length - 1].getAttribute('id');
+                    }
+
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (current && link.getAttribute('href') === '#' + current) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+
+                window.addEventListener('scroll', updateActiveNav);
+                updateActiveNav();
+            });
+
+            // 3. 中英文雙語切換功能
+            const translations = {
+                zh: {
+                    brand: "蔡芳宇54 | 個人作品集",
+                    nav_about: "關於我",
+                    nav_exp: "個人經歷",
+                    nav_skills: "個人技能",
+                    nav_music: "音樂作品",
+                    nav_video: "影片作品",
+                    nav_img: "圖片作品",
+                    nav_reflect: "學習心得與反思",
+                    hero_sub: "歡迎來到我的部落格！",
+                    hero_title: "蔡芳宇 的個人部落格",
+                    hero_btn: "認識我",
+                    about_title: "關於我",
+                    about_sub: "在此部落格中，將分享我在工作上及生活中的點滴。",
+                    about_name: "蔡芳宇",
+                    about_school: "國立台北教育大學",
+                    about_role: "大學部學生",
+                    about_p1: "我是一位大學生，專注於<mark>課堂學習</mark> 和 <mark>C++ 程式設計</mark>。",
+                    about_p2: "此外，我也熱愛閱讀、遊玩線上電子遊戲、參觀展覽。",
+                    about_p3: "未來希望能持續深耕軟體工程與系統開發領域，強化演算法與後端架構的實務能力，並結合生成式 AI 工具提升開發與創作效率，目標是做出穩定且能解決實際問題的系統。",
+                    exp_title: "個人經歷",
+                    exp_sub: "我的學習與工作歷程",
+                    exp_item1: "國立台北教育大學資訊科學系學士",
+                    exp_item2: "XXX大學碩士生",
+                    exp_tbc: "未完<br />待續",
+                    skills_title: "個人技能",
+                    skills_sub: "程式語言與數位創作工具",
+                    skills_cat1: "程式設計能力",
+                    skills_cat2: "網頁技術與 AI 應用",
+                    skill_img: "AI 圖像生成（Gemini Nano Banana）",
+                    skill_music: "AI 音樂生成（Google Lyria 3.5 / Suno AI）",
+                    skill_prompt: "文案撰寫與 Prompt 設計",
+                    skill_video: "AI 影片生成與剪輯（Claude）",
+                    music_title: "音樂作品",
+                    music_sub: "AI 生成音樂與創作說明",
+                    music1_heading: "Google Lyria 3.5 生成式音樂",
+                    music1_desc: "使用 Google Lyria 3.5 模型，創作一首結合 <strong>Ambient</strong> 與 <strong>Dark Downtempo</strong> 風格的純音樂。將速度設定在約 60 BPM，營造緩慢且極具空間感的聽覺氛圍，配上選用低沉的 Synth Pad、深邃的 Sub-bass、輕柔的 Electric Piano，並疊加帶有厚重 Reverb 的環境音效。開頭以微弱的黑膠雜音與延伸的低音漸入，全曲刻意避免強烈的節奏起伏，在寧靜、沉靜且空靈的情緒中慢慢 Fade out，適合發呆、冥想與放空時聆聽。",
+                    music1_name: "空靈樂",
+                    music2_heading: "Suno AI，獨一無二的音樂創作",
+                    music2_desc: "使用 Suno AI 進行音樂創作，結合主題設定與曲風描述，完成歌曲《鳳凰花開的那天》。作品以畢業季節與青春回憶為主題，呈現出溫暖且帶有離別感傷的氛圍。",
+                    music2_name: "鳳凰花開的那天",
+                    video_title: "影片作品",
+                    video_sub: "期中專案成果展示",
+                    video1_heading: "期中專案──皮克敏走路開花宣傳片",
+                    video1_desc: "本專案使用 <strong>Claude</strong> 協助生成可愛風格的 AI 宣傳影片，希望透過輕鬆有趣的故事推廣《皮克敏》給更多人，吸引大家更樂於出門散步，也能在遊戲中結交更多好友一同遊玩。影片描繪主角最初總是待在家中感到無聊，自從接觸皮克敏後，為了累積種花與培養皮克敏的獎勵收益，開始減少搭乘公車，改以步行或騎腳踏車代步。在日常移動中不僅增加了運動量，也讓原本平凡的生活變得更有趣、更有動力走出戶外探索。",
+                    img_title: "圖片作品",
+                    img_sub: "點擊圖片可放大查看",
+                    img1_heading: "《我的礁島想像》──用 Gemini Nano Banana 打造創意圖像",
+                    img1_desc: "以「礁島」為固定主體，構思島上的海岸環境、動植物與建築特色，使用 Gemini（Nano Banana 模型）撰寫 prompt，並透過控制 prompt 中的風格描述，產出不同風格的圖片。左圖以<strong>寫實風格</strong>呈現礁島的整體景觀，右圖則以<strong>畢卡索立體派風格</strong>突顯島上的特色。",
+                    img1_left: "礁島自然風",
+                    img1_right: "礁島畢卡索風",
+                    img2_heading: "從 AI 商品到廣告文案",
+                    img2_desc: "先用 prompt 控制 Gemini（Nano Banana 模型）生成一款「新商品」的產品圖片（檸檬汽水），再針對這項商品設計 prompt，讓 AI 生成產品介紹與推廣文案（如 slogan、社群貼文或廣告腳本），最後將商品圖片與廣告文案結合，整理成一份完整的廣告成品。",
+                    img2_name: "檸檬汽水",
+                    ad_label: "廣告文案",
+                    ad_post_title: "【貼文內文】",
+                    ad_hash_title: "【貼文標籤 Hashtags】",
+                    reflect_title: "學習心得與反思",
+                    reflect_sub: "本學期的學習收穫與 AI 工具應用",
+                    reflect_p1: "在修習這門課程後，我學到了許多實用的技能，也實際接觸到各式各樣的 AI 功能。透過課堂上的動手實作，我深刻意識到如今的 AI 技術進步飛速——它不僅能生成精緻的作品圖像與影片，甚至能寫出宛如真實出現在 Instagram 上的廣告宣傳文案，連 emoji 的搭配都掌握得恰到好處。",
+                    reflect_p2: "這堂課讓我帶走許多寶貴的經驗，包括實用的 Prompt 控制公式與樣板，未來只要想更精準地引導 AI，都能回頭參照樣板進行微調。同時我也學到一個很棒的技巧：為了避免 AI 產出過度生硬的「AI 味」成品，我們可以先尋找自己平常喜歡的版型或參考風格，再讓 AI 依照該架構去延伸生成。整體而言，這學期確實收穫了許多能實際運用在未來創作與開發上的技巧！",
+                    footer_contact: "聯絡我：",
+                    footer_updated: "最後更新日期：2026年12月17日",
+                    btn_close: "關閉"
+                },
+                en: {
+                    brand: "Fang-Yu Tsai 54 | Portfolio",
+                    nav_about: "About",
+                    nav_exp: "Experience",
+                    nav_skills: "Skills",
+                    nav_music: "Music",
+                    nav_video: "Video",
+                    nav_img: "Gallery",
+                    nav_reflect: "Reflection",
+                    hero_sub: "Welcome to My Portfolio!",
+                    hero_title: "Fang-Yu Tsai's Portfolio",
+                    hero_btn: "About Me",
+                    about_title: "About Me",
+                    about_sub: "Sharing my academic journey, projects, and daily life.",
+                    about_name: "Fang-Yu Tsai",
+                    about_school: "National Taipei University of Education ",
+                    about_role: "Undergraduate Student",
+                    about_p1: "I am a university student focusing on <mark>coursework</mark> and <mark>C++ programming</mark>.",
+                    about_p2: "In my free time, I enjoy reading, playing online games, and visiting exhibitions.",
+                    about_p3: "In the future, I aim to deepen my expertise in software engineering and system development, strengthening my skills in algorithms and backend architecture while integrating generative AI tools to build reliable, real-world solutions.",
+                    exp_title: "Education & Experience",
+                    exp_sub: "My academic and learning journey",
+                    exp_item1: "B.S. in Computer Science, NTUE",
+                    exp_item2: "M.S. Student (Planned)",
+                    exp_tbc: "To Be<br />Cont.",
+                    skills_title: "Skills",
+                    skills_sub: "Programming languages and digital creation tools",
+                    skills_cat1: "Programming",
+                    skills_cat2: "Web & AI Tools",
+                    skill_img: "AI Image Generation (Gemini Nano Banana)",
+                    skill_music: "AI Music Generation (Google Lyria 3.5 / Suno AI)",
+                    skill_prompt: "Copywriting & Prompt Design",
+                    skill_video: "AI Video Generation (Claude)",
+                    music_title: "Music Works",
+                    music_sub: "AI-generated music and creative notes",
+                    music1_heading: "Google Lyria 3.5 Generative Music",
+                    music1_desc: "Created an instrumental track blending <strong>Ambient</strong> and <strong>Dark Downtempo</strong> styles using Google Lyria 3.5. Set around 60 BPM, it builds a slow, spacious atmosphere with deep Synth Pads, Sub-bass, soft Electric Piano, and heavily reverberated ambient textures. Opening with subtle vinyl crackle and fading out peacefully, it is ideal for relaxing and meditation.",
+                    music1_name: "Ethereal Echoes",
+                    music2_heading: "Suno AI Original Song",
+                    music2_desc: "Created using Suno AI with custom themes and genre prompts, completing the song 'The Day Phoenix Flowers Bloom.' Centered on graduation and youthful memories, it carries a warm yet bittersweet farewell tone.",
+                    music2_name: "The Day Phoenix Flowers Bloom",
+                    video_title: "Video Project",
+                    video_sub: "Midterm project showcase",
+                    video1_heading: "Midterm Project — Pikmin Bloom Promo Video",
+                    video1_desc: "This project uses <strong>Claude</strong> to help generate a charming AI promotional video introducing Pikmin Bloom in a fun, lighthearted way to encourage outdoor walking. It tells the story of a protagonist who moves from boredom at home to walking and cycling daily to collect flower rewards.",
+                    img_title: "Image Gallery",
+                    img_sub: "Click any image to enlarge",
+                    img1_heading: "My Reef Island Imagination — Gemini Nano Banana",
+                    img1_desc: "Using a reef island as the consistent subject, I crafted prompts in Gemini (Nano Banana model) to generate contrasting artistic styles. The left image uses a <strong>realistic style</strong>, while the right image uses a <strong>Picasso cubist style</strong>.",
+                    img1_left: "Reef Island (Realistic)",
+                    img1_right: "Reef Island (Picasso Style)",
+                    img2_heading: "From AI Product to Ad Copy",
+                    img2_desc: "First, I generated a new product image (Lemon Soda) using Gemini (Nano Banana model). Then I designed prompts to generate marketing copy and hashtags, combining them into a complete advertisement.",
+                    img2_name: "Lemon Soda",
+                    ad_label: "Ad Copy",
+                    ad_post_title: "[Post Content]",
+                    ad_hash_title: "[Hashtags]",
+                    reflect_title: "Learning Reflection",
+                    reflect_sub: "Takeaways and AI tool applications this semester",
+                    reflect_p1: "Through this course, I learned many practical skills and explored a wide range of AI tools. Hands-on practice made me realize how rapidly AI is advancing—not only generating refined images and videos, but also writing natural Instagram-style ad copy with well-placed emojis.",
+                    reflect_p2: "I gained practical prompt formulas and templates to guide AI more precisely in the future. I also learned a useful tip to avoid an overly 'AI-generated' look by referencing existing layouts and styles I like first. Overall, it has been a very rewarding semester!",
+                    footer_contact: "Contact: ",
+                    footer_updated: "Last Updated: Dec 17, 2026",
+                    btn_close: "Close"
+                }
+            };
+
+            let currentLang = 'zh';
+            const langToggleBtn = document.getElementById('langToggle');
+
+            function applyLanguage(lang) {
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.getAttribute('data-i18n');
+                    if (translations[lang] && translations[lang][key]) {
+                        el.textContent = translations[lang][key];
+                    }
+                });
+                document.querySelectorAll('[data-i18n-html]').forEach(el => {
+                    const key = el.getAttribute('data-i18n-html');
+                    if (translations[lang] && translations[lang][key]) {
+                        el.innerHTML = translations[lang][key];
+                    }
+                });
+                langToggleBtn.textContent = lang === 'zh' ? 'EN' : '中文';
+                document.documentElement.lang = lang === 'zh' ? 'zh-TW' : 'en';
+            }
+
+            langToggleBtn.addEventListener('click', function () {
+                currentLang = currentLang === 'zh' ? 'en' : 'zh';
+                applyLanguage(currentLang);
+            });
+        </script>
+    </body>
+</html>
